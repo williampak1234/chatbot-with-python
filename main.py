@@ -52,7 +52,7 @@ def end():
     print('Congratulations, have a nice day!')
 
 
-greet('Aid', '2025')  # change it as you need
+greet('Aid', '2025')
 remind_name()
 guess_age()
 count()
